@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aprendizaje Activo de Bases de Datos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --accent: #f43f5e;
+      --bg: #f8fafc;
+      --dark: #0f172a;
+      --light: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary), #3b82f6);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 800px;
+      margin: auto;
+    }
+    section {
+      padding: 4rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 1.5rem;
+      color: var(--primary);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--light);
+      padding: 1.5rem;
+      border-radius: 1rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .accordion {
+      margin-top: 2rem;
+    }
+    .accordion-item {
+      background: white;
+      margin-bottom: 1rem;
+      border-radius: 0.75rem;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+    .accordion-header {
+      padding: 1rem;
+      cursor: pointer;
+      font-weight: 600;
+      background: var(--primary);
+      color: white;
+    }
+    .accordion-content {
+      display: none;
+      padding: 1rem;
+    }
+    footer {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      h2 { font-size: 1.5rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Aprendizaje Activo de Bases de Datos</h1>
+  <p>Una propuesta metodológica basada en proyectos y prácticas ágiles para desarrollar competencias reales en Ingeniería Informática.</p>
+</header>
+
+<section>
+  <h2>📊 Resumen Gráfico</h2>
+  <div class="grid">
+    <div class="card"><strong>Problema</strong><br>Asignaturas tempranas y desconectadas del desarrollo real.</div>
+    <div class="card"><strong>Solución</strong><br>Proyecto PLAYROCK + metodología PROBLAM.</div>
+    <div class="card"><strong>Metodología</strong><br>ABP + Scrum adaptado (sprints, roles, feedback).</div>
+    <div class="card"><strong>Impacto</strong><br>Mejora progresiva en competencias técnicas y trabajo en equipo.</div>
+  </div>
+</section>
+
+<section>
+  <h2>🧩 El Problema</h2>
+  <p>Las bases de datos se enseñan en segundo curso, cuando el estudiantado aún no ha consolidado competencias en desarrollo de software. Esto dificulta un aprendizaje profundo y transferible al entorno profesional.</p>
+</section>
+
+<section>
+  <h2>🚀 La Propuesta</h2>
+  <p>Se diseña un proyecto realista: <strong>PLAYROCK</strong>, una red social para fans del rock, que permite trabajar todas las fases iniciales del ciclo de vida de una base de datos.</p>
+  <div class="accordion">
+    <div class="accordion-item">
+      <div class="accordion-header">1️⃣ Diseño Conceptual</div>
+      <div class="accordion-content">Modelo entidad-relación y diccionario de datos.</div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header">2️⃣ Diseño Lógico</div>
+      <div class="accordion-content">Transformación al modelo relacional.</div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header">3️⃣ Construcción</div>
+      <div class="accordion-content">Implementación en SQL (DDL, restricciones, triggers).</div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header">4️⃣ Carga de Datos</div>
+      <div class="accordion-content">Inserción manual y copia desde fuentes externas.</div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header">5️⃣ Funcionalidades</div>
+      <div class="accordion-content">Consultas y modificaciones SQL alineadas con requisitos.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>📈 Resultados</h2>
+  <ul>
+    <li>Incremento progresivo en calificaciones.</li>
+    <li>70% tasa de rendimiento global.</li>
+    <li>Alta valoración estudiantil (95% positivo sistema incremental).</li>
+    <li>Mejora en comunicación, compromiso y madurez de equipos.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>🎯 Implicaciones</h2>
+  <p>La integración de aprendizaje basado en proyectos y marcos ágiles mejora la adquisición de competencias técnicas y transversales, alineando la formación universitaria con el entorno profesional.</p>
+</section>
+
+<footer>
+  <p><strong>Cita APA:</strong><br>
+  Martínez-Prieto, M. A., Mielgo, P., Bregón, A., & Silvestre, J. (2025). Aprendizaje activo de bases de datos orientado a competencias en Ingeniería Informática. <em>Actas de las Jenui</em>, 10, 101–109.</p>
+</footer>
+
+<script>
+  const headers = document.querySelectorAll('.accordion-header');
+  headers.forEach(header => {
+    header.addEventListener('click', () => {
+      const content = header.nextElementSibling;
+      content.style.display = content.style.display === 'block' ? 'none' : 'block';
+    });
+  });
+</script>
+
+</body>
+</html>
